@@ -17,9 +17,7 @@
     "mod.ModItemsMixin",
     "mod.SeasonCommandsMixin",
     "mod.SeasonHandlerMixin",
-    "packet.BiomePaletteMixin",
-    "polymer.BlockModelTypeMixin",
-    "polymer.DefaultModelDataMixin"
+    "packet.BiomePaletteMixin"
   ],
   "injectors": {
     "defaultRequire": 1
